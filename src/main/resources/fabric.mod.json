@@ -3,6 +3,7 @@
   "id": "donutoptimizer",
   "version": "${version}",
   "name": "DonutSMP Optimizer",
+  "author": "Kavsresos",
   "description": "Client-side crystal and respawn anchor optimizer. /donutsmpoptimizer on|off",
   "environment": "client",
   "entrypoints": { "client": ["com.donutoptimizer.DonutOptimizerClient"] },
