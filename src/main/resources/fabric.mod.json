@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "donutoptimizer",
+  "version": "${version}",
+  "name": "DonutSMP Optimizer",
+  "description": "Client-side crystal and respawn anchor optimizer. /donutsmpoptimizer on|off",
+  "environment": "client",
+  "entrypoints": { "client": ["com.donutoptimizer.DonutOptimizerClient"] },
+  "depends": { "fabricloader": ">=0.19.5", "minecraft": "~26.3", "java": ">=25", "fabric-api": "*" }
+}
