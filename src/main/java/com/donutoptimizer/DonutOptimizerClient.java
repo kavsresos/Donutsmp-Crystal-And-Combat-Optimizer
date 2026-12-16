@@ -21,6 +21,10 @@ import net.minecraft.world.level.block.state.BlockState;
 public class DonutOptimizerClient implements ClientModInitializer {
     private static boolean enabled = true;
 
+    public static boolean isEnabled() {
+        return enabled;
+    }
+
     @Override
     public void onInitializeClient() {
         // Crystal optimizer: hide a crystal the moment you hit it,

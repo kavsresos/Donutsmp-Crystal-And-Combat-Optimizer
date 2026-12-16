@@ -2,6 +2,7 @@ DonutSMP Optimizer is a client-side Fabric mod for Minecraft 26.3 that changes h
 
 Crystal optimizer: removes an end crystal on your screen as soon as you hit it, without waiting for the server.
 Anchor optimizer: removes a charged respawn anchor on your screen as soon as you set it off.
+Explosion particles: hidden on your screen while the optimizer is on.
 Commands: /donutsmpoptimizer on or off. It's on by default.
 
 Requires Fabric Loader and Fabric API. It doesn't aim, click or manage your inventory for you.
